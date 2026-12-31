@@ -29,7 +29,7 @@
     "jsonwebtoken": "^9.0.2",
     "mailgen": "^2.0.28",
     "node-fetch": "^3.3.2",
-    "nodemailer": "^6.9.13",
+    "nodemailer": "^10.1.4",
     "zod": "^3.23.0-canary.20240417T010051"
   },
   "devDependencies": {
