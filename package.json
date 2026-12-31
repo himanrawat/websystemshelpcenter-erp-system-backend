@@ -27,7 +27,7 @@
     "express": "^4.19.2",
     "express-validator": "^7.0.1",
     "jsonwebtoken": "^9.0.2",
-    "mailgen": "^2.0.28",
+    "mailgen": "^2.0.32",
     "node-fetch": "^3.3.2",
     "nodemailer": "^6.9.13",
     "zod": "^3.23.0-canary.20240417T010051"
