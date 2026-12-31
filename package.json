@@ -30,7 +30,7 @@
     "mailgen": "^2.0.28",
     "node-fetch": "^3.3.2",
     "nodemailer": "^6.9.13",
-    "zod": "^3.23.0-canary.20240417T010051"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/bcrypt": "^5.0.2",
