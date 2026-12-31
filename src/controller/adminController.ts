@@ -14,7 +14,6 @@ import {
 	supportTemplate,
 } from "../utils/mail";
 import { generateRandomToken, generate_id, sendOtp } from "../utils/helper";
-import { promise } from "zod";
 
 let config = {
 	service: "gmail",
